@@ -19,4 +19,13 @@
         android:id="@+id/recyclerView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"/>
+    <TextView
+        android:id="@+id/footerText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="© 2026 Ahmed Store"
+        android:gravity="center"
+        android:padding="12dp"
+        android:textColor="@android:color/darker_gray"/>
+
 </LinearLayout>

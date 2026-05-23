@@ -1,9 +1,9 @@
 package com.example.test_project.ui.theme;
 
 public class product {
-    private String name;
-    private double price;
-    private int imageRes;
+    private static String name;
+    private static double price;
+    private static int imageRes;
 
     public product(String name, double price, int imageRes) {
         this.name = name;
@@ -11,7 +11,7 @@ public class product {
         this.imageRes = imageRes;
     }
 
-    public String getName() {
+    public static String getName() {
         return name;
     }
 
@@ -19,7 +19,7 @@ public class product {
         this.name = name;
     }
 
-    public double getPrice() {
+    public static double getPrice() {
         return price;
     }
 
@@ -27,7 +27,7 @@ public class product {
         this.price = price;
     }
 
-    public int getImageRes() {
+    public static int getImageRes() {
         return imageRes;
     }
 
