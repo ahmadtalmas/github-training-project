@@ -1,7 +1,7 @@
 # Simple Store App
 
 ## Description
-A simple Android app with AppBar, footer, cards, and a Detail screen.  
+This is a Simple Android app with AppBar, footer, cards, and a Details screen.  
 The app demonstrates navigation, styling, and RecyclerView usage.
 
 ## Techniques Used
